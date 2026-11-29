@@ -78,8 +78,8 @@ cd ..
 # awscli uses flit_core
 #
 ${PVENV}/bin/pip install "flit_core<3.12.1"
-$THOME/build/unpack aws-cli-2.40.3
-cd aws-cli-2.40.3
+$THOME/build/unpack aws-cli-2.42.5
+cd aws-cli-2.42.5
 #
 # we definitely need no-build-isolation, because we need to use the
 # patched awscrt we've just installed
