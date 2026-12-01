@@ -4,4 +4,4 @@
 #
 # build dependency for current pandas
 #
-${THOME}/build/pkg_pep518 -N TRIBversioneer-python-313 versioneer-0.29
+${THOME}/build/pkg_pep518 -N TRIBversioneer-python-313 versioneer-0.30
