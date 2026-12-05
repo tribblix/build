@@ -2,4 +2,4 @@
 #
 # SPDX-License-Identifier: CDDL-1.0
 #
-${THOME}/build/pkg_pep518 -N TRIBhttpcore2-python-313 httpcore2-2.17.0
+${THOME}/build/pkg_pep518 -N TRIBhttpcore2-python-313 httpcore2-2.18.0
