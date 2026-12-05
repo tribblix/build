@@ -1,5 +1,10 @@
 JDK 28 now that jdk27 has been branched off.
 
+28+27
+
+Minor patch noise.
+Now in stabilisation phase.
+
 28+26
 
 Trivial patch noise.

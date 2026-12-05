@@ -11,7 +11,7 @@
  # include OS_HEADER(mutex)
 --- a/src/hotspot/share/runtime/park.hpp	Wed Jul  6 08:12:32 2022
 +++ b/src/hotspot/share/runtime/park.hpp	Thu Jul  7 14:01:18 2022
-@@ -28,7 +28,7 @@
+@@ -30,7 +30,7 @@
  #include "utilities/debug.hpp"
  #include "utilities/globalDefinitions.hpp"
  
