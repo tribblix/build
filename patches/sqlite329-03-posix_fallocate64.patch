@@ -1,7 +1,7 @@
 --- a/sqlite3.c	Wed Jul 10 19:07:04 2019
 +++ b/sqlite3.c	Sun Aug 11 13:35:24 2019
-@@ -38297,7 +38297,11 @@
- #define osFchmod    ((int(*)(int,mode_t))aSyscall[14].pCurrent)
+@@ -41159,7 +41159,11 @@
+ #endif
  
  #if defined(HAVE_POSIX_FALLOCATE) && HAVE_POSIX_FALLOCATE
 +#if !defined(_LP64) && _FILE_OFFSET_BITS == 64
