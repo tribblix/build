@@ -2,9 +2,9 @@
 #
 # SPDX-License-Identifier: CDDL-1.0
 #
-${THOME}/build/unpack cups-pdf_3.0.2
+${THOME}/build/unpack cups-pdf_3.0.3
 # note that tarball and contents are slightly different names
-cd cups-pdf-3.0.2/src
+cd cups-pdf-3.0.3/src
 gcc -O -m64 -s cups-pdf.c -o cups-pdf -lcups
 cd ..
 
