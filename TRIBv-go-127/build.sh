@@ -30,7 +30,7 @@
 #
 rm -fr /tmp/gg
 mkdir -p /tmp/gg/usr/versions
-(cd /tmp/gg/usr/versions ; $THOME/build/unpack go1.27.4.illumos-amd64)
+(cd /tmp/gg/usr/versions ; $THOME/build/unpack go1.27.5.illumos-amd64)
 mv /tmp/gg/usr/versions/go /tmp/gg/usr/versions/go-1.27
 # package gopls
 # need to not be at a valid GOROOT
