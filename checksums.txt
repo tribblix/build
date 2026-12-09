@@ -8241,3 +8241,4 @@ httpx2-2.18.1.tar.gz f88c9d269efd0b6ee4a8e646a58d2729e91deca8573c99b735de5c9623c
 parso-0.8.8.tar.gz 8cc31cc3fce25a75343bfa1bbb4037700fb9f695a6c4c3032b3cc4a53d1b996c
 lib4sbom-0.11.2-py3-none-any.whl fe489d18a53465c190e31286f4477e905de1e8288c1333dd5c3ddfea233aa7f7
 google_auth-2.63.4.tar.gz 4433d2eeadee8c4bb5b5f5bdb3f22ee73ce6f8f27f9befd9519732c49a54cc1d
+palemoon-35.1.0.solaris2.11-x86_64-illumos.tar.xz af9133062a16a1b3aedc1c1fbd5a99e18978b2f8c69220ed5ddea8244844961d
