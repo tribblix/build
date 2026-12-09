@@ -7,4 +7,4 @@
 # [cli] click pygments rich
 # [http2] h2
 #
-${THOME}/build/pkg_pep518 TRIBhttpx2-python-313 httpx2-2.18.0
+${THOME}/build/pkg_pep518 TRIBhttpx2-python-313 httpx2-2.18.1
