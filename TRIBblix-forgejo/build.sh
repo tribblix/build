@@ -2,14 +2,14 @@
 #
 # SPDX-License-Identifier: CDDL-1.0
 #
-$THOME/build/unpack forgejo-src-15.0.12
-cd forgejo-src-15.0.12
+$THOME/build/unpack forgejo-src-15.0.13
+cd forgejo-src-15.0.13
 #
 # download the proper tarball, not the automated source dump
 # this way, the assets are pregenerated and all you have to do
 # is build the binary
 #
-env PATH=/usr/versions/go-1.26/bin:$PATH TAGS="bindata timetzdata sqlite sqlite_unlock_notify" gmake build
+env PATH=/usr/versions/go-1.27/bin:$PATH TAGS="bindata timetzdata sqlite sqlite_unlock_notify" gmake build
 
 #
 # yes, the executable is called gitea, because forgejo is a gitea
