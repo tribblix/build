@@ -1,4 +1,4 @@
 PKG="TRIBexiftool"
 NAME="ExifTool"
-VERSION="13.59.0"
+VERSION="13.68.0"
 ZAP_URL="https://exiftool.org/"

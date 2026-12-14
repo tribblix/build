@@ -6,8 +6,8 @@
 # Archive::Zip we already had, Compress::Raw:Lzma and POSIX::strptime were easy
 # others send you down the rabbit hole
 #
-${THOME}/build/unpack Image-ExifTool-13.59
-cd Image-ExifTool-13.59
+${THOME}/build/unpack Image-ExifTool-13.68
+cd Image-ExifTool-13.68
 perl Makefile.PL
 make
 ${THOME}/build/genpkg TRIBexiftool
