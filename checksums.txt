@@ -8304,3 +8304,5 @@ libpass-1.9.6-py3-none-any.whl 614f7711773cb7f1ccdb1089989be0096dcb1f18901c46cde
 pgbouncer-1.26.2.tar.gz bc3c7241160cda1648d34a89bea317b2a0be5db0a276b4232b4a880d603956d7
 python_sbom-0.6.0.tar.gz 421c17401046b3eeafb5b46cdac1ff3b5d56664ea63fb2b0155977fe11c54898
 python_sbom_backend-0.1.1-py3-none-any.whl 59f65df170b6bf9666db937af682f0815f20ca5df6fd498af92b5bdf62871599
+virtualenv-21.18.1.tar.gz a7bd065c3ac0c1d22f541065acfe4eb9ca047adac454d2585e8db0a77d4ce116
+python_discovery-1.9.14.tar.gz fe8ef14fa0cf529ff55f3a97b3b7bb271b736195cc51446fb1ba293be46d0062
