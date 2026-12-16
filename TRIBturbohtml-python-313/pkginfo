@@ -1,0 +1,4 @@
+PKG="TRIBturbohtml-python-313"
+NAME="Python turbohtml"
+VERSION="1.17.3.0"
+ZAP_URL="https://pypi.org/project/turbohtml/"
