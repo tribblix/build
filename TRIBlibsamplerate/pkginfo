@@ -1,4 +1,4 @@
 PKG="TRIBlibsamplerate"
 NAME="Secret Rabbit Code (aka libsamplerate)"
 VERSION="0.1.9.1"
-ZAP_URL="http://www.mega-nerd.com/SRC/"
+ZAP_URL="https://www.mega-nerd.com/SRC/"

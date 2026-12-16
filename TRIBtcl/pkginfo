@@ -1,4 +1,4 @@
 PKG="TRIBtcl"
 NAME="Tcl - Tool Command Language"
 VERSION="8.6.15.0"
-ZAP_URL="http://www.tcl.tk/"
+ZAP_URL="https://www.tcl-lang.org/"

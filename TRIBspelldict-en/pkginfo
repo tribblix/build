@@ -1,4 +1,4 @@
 PKG="TRIBspelldict-en"
 NAME="Spell checking dictionaries - english"
 VERSION="2020.12.07.0"
-ZAP_URL="http://wordlist.aspell.net/dicts/"
+ZAP_URL="https://wordlist.aspell.net/dicts/"

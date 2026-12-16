@@ -1,4 +1,4 @@
 PKG="TRIBlibetpan"
 NAME="Mail access framework"
 VERSION="1.9.4.3"
-ZAP_URL="http://www.etpan.org/libetpan.html"
+ZAP_URL="https://www.etpan.org/libetpan.html"
