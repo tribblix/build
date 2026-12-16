@@ -7,6 +7,4 @@
 #
 # and note that MesonPy on PyPi is something completely different
 #
-# used by the pandas and scikit-image build
-#
-${THOME}/build/pkg_pep518 TRIBmesonpy-python-313 meson_python-0.20.0
+${THOME}/build/pkg_pep518 -N TRIBmesonpy-python-313 meson_python-0.22.1
