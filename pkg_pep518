@@ -156,6 +156,12 @@ PATH="/usr/versions/python-${PYVER}/bin:$PATH"
 export PATH
 
 #
+# skip SBOM generation if we can
+#
+PYTHON_SBOM_DISABLE=1
+export PYTHON_SBOM_DISABLE
+
+#
 # define and create working location
 #
 BDIR="${BROOT}/pkg.$$"
