@@ -215,7 +215,7 @@ sed -i '/\/direct_url.json,sha/d' $(find "${BDIR}/usr/versions/python-${PYVER}/l
 #
 find "${BDIR}/usr/versions/python-${PYVER}/lib/python${PYVER}/site-packages" -name '*.cdx.json' -exec rm {} \;
 find "${BDIR}/usr/versions/python-${PYVER}/lib/python${PYVER}/site-packages" -name sboms -type d -exec rmdir {} \;
-sed -i '/\/filelock.cdx.json,sha/d' $(find "${BDIR}/usr/versions/python-${PYVER}/lib/python${PYVER}/site-packages" -name RECORD)
+sed -i '/.cdx.json,sha/d' $(find "${BDIR}/usr/versions/python-${PYVER}/lib/python${PYVER}/site-packages" -name RECORD)
 
 
 #
