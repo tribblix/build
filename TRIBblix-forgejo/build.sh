@@ -2,8 +2,8 @@
 #
 # SPDX-License-Identifier: CDDL-1.0
 #
-$THOME/build/unpack forgejo-src-15.0.13
-cd forgejo-src-15.0.13
+$THOME/build/unpack forgejo-src-15.0.14
+cd forgejo-src-15.0.14
 #
 # download the proper tarball, not the automated source dump
 # this way, the assets are pregenerated and all you have to do
