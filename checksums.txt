@@ -8329,3 +8329,4 @@ google_api_core-2.46.2.tar.gz 5904871e1779d85dbf44768ec8f3927c736816bc4a18ad824e
 google_auth-2.63.7.tar.gz 98b2b03bdd951e643512e34d3da528c1a7af85d4d2fead61512c3f5a89a3b944
 google_cloud_core-2.9.2.tar.gz e89f2fc35ceae247803940c17fec20ee447a270f4f945a1d44c708c392adf49b
 google_cloud_storage-3.18.2.tar.gz 18ca009b2b2d620a392651b66417d52e8111a6a14ecfdf5374f237d3463bca14
+google_resumable_media-2.11.1.tar.gz e00ecb2af9297fcd49a5b5fd444130f62b3b239f93ced529d61c0046d022e0af
