@@ -8362,3 +8362,4 @@ soupsieve-4.1.6.tar.gz 7bf8e1f92ffd3fffa5ed6e6bea5522ffebb7ea54e1d50e53552f3f597
 xlsxwriter-3.3.7.tar.gz 2ccfa028fba09a864806f78894f3b225fe8691cf7cdad01c377fbefffafab97e
 oslo_utils-10.4.0.tar.gz ef1a10dcb700eb009c507895961602196e1648c537d792b00eca477ec0479b46
 openstacksdk-4.27.0.tar.gz b21cba1bd7d2981c7b18d7fc7d57b2e74d23ed3a6deea6d31a871336adef3b8d
+pyleri-1.5.2.tar.gz bbff8d05519760f02c776654a52683c5f3e4eb45eafa9faad3fefc01f2d05fb2
