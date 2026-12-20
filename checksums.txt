@@ -8361,3 +8361,4 @@ pypdf-7.4.2.tar.gz f1051628b0743fbbb547b7d2a2cfac8a66dafd038605502b8a0f5fd815ce9
 soupsieve-4.1.6.tar.gz 7bf8e1f92ffd3fffa5ed6e6bea5522ffebb7ea54e1d50e53552f3f5973bd6290
 xlsxwriter-3.3.7.tar.gz 2ccfa028fba09a864806f78894f3b225fe8691cf7cdad01c377fbefffafab97e
 oslo_utils-10.4.0.tar.gz ef1a10dcb700eb009c507895961602196e1648c537d792b00eca477ec0479b46
+openstacksdk-4.27.0.tar.gz b21cba1bd7d2981c7b18d7fc7d57b2e74d23ed3a6deea6d31a871336adef3b8d
