@@ -2,8 +2,8 @@
 #
 # SPDX-License-Identifier: CDDL-1.0
 #
-${THOME}/build/unpack Readonly-2.05
-cd Readonly-2.05
+${THOME}/build/unpack Readonly-2.06
+cd Readonly-2.06
 perl Build.PL
 ./Build
 rm -fr /tmp/hoaa
