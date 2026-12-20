@@ -8368,3 +8368,4 @@ python_sbom-0.7.1.tar.gz 8bd026d6f6b15d6c00d7ae8ff853aec50981496e1fb73a171c0f3ec
 python_multipart-0.0.37.tar.gz fb853e2f2e160cd6139a296c638bb656ab78c5fd37ae07b73e50801b7d936808
 keystonemiddleware-14.0.0.tar.gz 7b87f23235fbe277b32a281ee4d2b36193b4740ed52e5af95f9056dfcc67fa66
 jupyterlab_server-2.29.0.tar.gz 6253ab24fda184633dfbf12239a742e24a1f795eadf221f97032e1db0ce19b77
+mkdocs_material-9.8.3.tar.gz 2f35b1ae91adb42ce98049e4c53fcadca7739a19d4037eb1968cc505114a1b4e
