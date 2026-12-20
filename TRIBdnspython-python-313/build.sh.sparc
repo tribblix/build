@@ -1,0 +1,9 @@
+#!/bin/sh
+#
+# SPDX-License-Identifier: CDDL-1.0
+#
+# dependencies cover [doh,idna]
+#
+# wheel build on sparc due to uv-build requirement
+#
+${THOME}/build/pkg_wheel TRIBdnspython-python-313 dnspython-2.9.2-py3-none-any.whl
