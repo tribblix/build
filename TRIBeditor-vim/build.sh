@@ -10,5 +10,5 @@
 #
 # needs gnu msgfmt
 #
-env TRIBBLIX_CFLAGS="-std=gnu99 -Wno-error=incompatible-pointer-types" ${THOME}/build/dobuild +gnu -64only vim-9.2.1310 -C "--with-compiledby=ptribble@tribblix --enable-gui=no --enable-pixman=no --without-x --disable-canberra"
-${THOME}/build/genpkg TRIBeditor-vim vim-9.2.1310
+env TRIBBLIX_CFLAGS="-std=gnu99 -Wno-error=incompatible-pointer-types" ${THOME}/build/dobuild +gnu -64only vim-9.2.1563 -C "--with-compiledby=ptribble@tribblix --enable-gui=no --enable-pixman=no --without-x --disable-canberra"
+${THOME}/build/genpkg TRIBeditor-vim vim-9.2.1563
