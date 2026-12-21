@@ -1,5 +1,9 @@
 JDK 29 now that jdk28 has been branched off.
 
+29+3
+
+Fixed up the (still broken) linker version detection.
+
 29+1, 29+2
 
 Trivial patch noise.

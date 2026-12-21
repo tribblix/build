@@ -1,15 +1,17 @@
---- a/make/autoconf/toolchain.m4	Sat Jul  3 15:56:43 2021
-+++ b/make/autoconf/toolchain.m4	Sat Jul  3 16:11:51 2021
-@@ -206,7 +206,11 @@
-   # Linux x86_64 needs higher binutils after 8265783
-   # (this really is a dependency on as version, but we take ld as a check for a general binutils version)
-   if test "x$OPENJDK_TARGET_CPU" = "xx86_64"; then
--    TOOLCHAIN_MINIMUM_LD_VERSION_gcc="2.25"
+It is, in general, impossible to determine what they're looking for this way,
+so just ignore the result.
+
+--- a/make/autoconf/toolchain.m4	Mon Dec 21 12:48:06 2026
++++ b/make/autoconf/toolchain.m4	Mon Dec 21 13:00:13 2026
+@@ -566,9 +566,11 @@
+     # If using mold it will look like:
+     #   mold 3.0.0 (compatible with GNU ld)
+     LINKER_VERSION_OUTPUT=`$LINKER -Wl,--version 2>&AS_MESSAGE_LOG_FD`
 +    if test "x$OPENJDK_TARGET_OS" = xsolaris; then
-+      TOOLCHAIN_MINIMUM_LD_VERSION_gcc=""
-+    else
-+      TOOLCHAIN_MINIMUM_LD_VERSION_gcc="2.25"
+     if test $? -ne 0; then
+       AC_MSG_ERROR([Failed to run linker version test. See config.log for details.])
+     fi
 +    fi
-   fi
  
-   # Use indirect variable referencing
+     LINKER_VERSION_STRING=`$ECHO "$LINKER_VERSION_OUTPUT" | $HEAD -n 1`
+     # Extract version number
