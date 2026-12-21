@@ -1,0 +1,4 @@
+PKG="TRIBlib-perl-5-params-someutil"
+NAME="Perl Params::SomeUtil module"
+VERSION="1.12.0"
+ZAP_URL="https://metacpan.org/pod/Params::SomeUtil"
