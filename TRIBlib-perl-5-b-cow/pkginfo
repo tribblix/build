@@ -1,0 +1,4 @@
+PKG="TRIBlib-perl-5-b-cow"
+NAME="Perl B::COW module"
+VERSION="0.007.0"
+ZAP_URL="https://metacpan.org/pod/B::COW"
