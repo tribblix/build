@@ -1,0 +1,13 @@
+The limited api doesn't work, there's a bunch of stuff missing.
+
+--- pygraphviz-2.0.4/setup.py~	Thu Oct 15 20:37:08 2026
++++ pygraphviz-2.0.4/setup.py	Tue Dec 22 22:28:12 2026
+@@ -60,7 +60,7 @@
+     # not available on PyPy or free-threaded CPython builds. See:
+     # https://github.com/joerick/python-abi3-package-sample
+     # https://www.swig.org/Doc4.3/Python.html#Python_stable_abi
+-    py_limited_api = sys.implementation.name == "cpython" and not (
++    py_limited_api = sys.implementation.name == "not-cpython" and not (
+         sysconfig.get_config_var("Py_GIL_DISABLED")
+     )
+     setup_options = {}
