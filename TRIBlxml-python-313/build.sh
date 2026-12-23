@@ -4,4 +4,4 @@
 #
 # lxml is also an optional dependency for the pelican importer, via bs4
 #
-${THOME}/build/pkg_pep518 -N TRIBlxml-python-313 lxml-6.1.3
+${THOME}/build/pkg_pep518 -N TRIBlxml-python-313 lxml-6.2.1
