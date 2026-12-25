@@ -1,0 +1,4 @@
+PKG="TRIBgnu-smalltalk"
+NAME="GNU Smalltalk"
+VERSION="3.2.5.0"
+ZAP_URL="https://www.gnu.org/software/smalltalk/"
