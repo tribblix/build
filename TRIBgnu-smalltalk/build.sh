@@ -12,7 +12,7 @@
 # smalltalk-3.2.5.tar.gz 06e574e818ec49f0555d948ae53b1453d8c1df59ef597dad911a4fd1ffba1cce
 #
 # original author of GNU Smalltalk was Steve Byrne (then at Sunsoft)
-# development of GNU Smalltalk seems rather passive since 2013 
+# development of GNU Smalltalk seems rather passive since 2013
 #
 # "The Smalltalk Report" June 1992 Vol I Number 8 issue by Steve Byrne
 # discusses the use of Emacs as a Smalltalk class browser
@@ -24,7 +24,7 @@
 
 # gst requires GNU tools like gcc (compiles only with gcc), gawk ...
 # must specify +gnu to add /usr/gnu/bin to PATH for configure and build
-# also  libtool pkg-config must be installed for configure and build to work
+# also libtool pkg-config must be installed for configure and build to work
 
 # gst can be built 64-bit but I think a 32bit version currently makes sense
 # GNU smalltalk uses 'int' (4 bytes) as object ID (also in 64bit case)
@@ -33,7 +33,7 @@
 # add ac_cv_header_expat_h=no to disable the xml/expat package
 # add ac_cv_header_zlib_h=no to disable the zlib package
 # add gst_cv_opengl_libs=no to disable the opengl package
-# 
+#
 # additional flags may be required to disable the many optional packages
 # such as Postgres,DBI/DBD,MySql,SDL
 
