@@ -1,0 +1,4 @@
+-p1 gnu-smalltalk-emacs.patch
+-p1 gnu-smalltalk-environ.patch
+-p1 gnu-smalltalk-filearg.patch
+-p1 gnu-smalltalk-relative-symlink.patch
