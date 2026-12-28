@@ -9,8 +9,8 @@
 # there's a necessary patch, otherwise it fails
 # Don't know how to make target `static'
 #
-${THOME}/build/unpack mod_perl-2.0.14
-cd mod_perl-2.0.14
+${THOME}/build/unpack mod_perl-2.0.15
+cd mod_perl-2.0.15
 perl Makefile.PL MP_APXS=/opt/tribblix/apache2/bin/apxs
 make
 #
