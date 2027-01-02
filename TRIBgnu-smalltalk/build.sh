@@ -36,10 +36,12 @@
 #
 # additional flags may be required to disable the many optional packages
 # such as Postgres,DBI/DBD,MySql,SDL
+# avoid TRIBgnu-libiconv dependency by using --with-libiconv-prefix=/usr
+# use /usr/bin/iconv instead of /usr/gnu/bin/iconv
 
 # build latest stable (very old) release 3.2.5 + some patches from 3.2.91
 # and a patch posted by Tino Calache
 # see the file $THOME/patches/smalltalk-3.2.5.0.pls for the list of patches
 
-env TRIBBLIX_CFLAGS='-std=gnu17 -fpermissive' ${THOME}/build/dobuild +gnu +32 smalltalk-3.2.5 -P /usr/gnu -C "--without-readline --with-gmp --without-emacs --disable-generational-gc --without-x --with-system-ffi=no --with-system-libltdl=no --with-tk=no --with-tcl=no --enable-gtk=no ac_cv_header_sqlite3_h=no ac_cv_header_expat_h=no ac_cv_header_zlib_h=no gst_cv_opengl_libs=no"
+env TRIBBLIX_CFLAGS='-std=gnu17 -fpermissive' ${THOME}/build/dobuild +gnu +32 smalltalk-3.2.5 -P /usr/gnu -C "--without-readline --with-gmp --with-libiconv-prefix=/usr --without-emacs --disable-generational-gc --without-x --with-system-ffi=no --with-system-libltdl=no --with-tk=no --with-tcl=no --enable-gtk=no ac_cv_header_sqlite3_h=no ac_cv_header_expat_h=no ac_cv_header_zlib_h=no gst_cv_opengl_libs=no"
 ${THOME}/build/genpkg TRIBgnu-smalltalk smalltalk-3.2.5
